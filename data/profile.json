@@ -61,7 +61,7 @@
       "authors": "Memorial Sloan Kettering Cancer Center",
       "venue": "Feb 2022 – May 2023",
       "description": "• Built a remote patient monitoring system in response to COVID, with Node.js REST APIs collecting IoT device data, handling <strong>40,000+ readings daily</strong> for 600+ patients in MongoDB<br/>• Developed responsive React.js dashboards for clinicians to track vitals and alerts in near real time, with page loads under 2 seconds<br/>• Integrated 4 third-party services and APIs (SMS and email alerts), removing the need for manual data entry<br/>• Hosted the platform on AWS (S3, Lambda, EC2) for 150+ clinical users with 99.9% uptime<br/>• Secured patient data with least-privilege AWS IAM roles and policies across 10+ services, following HIPAA-aligned practices",
-      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%22160%22%3E%3Crect%20width%3D%22240%22%20height%3D%22160%22%20fill%3D%22%231B4F72%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2294%22%20font-family%3D%22sans-serif%22%20font-size%3D%2240%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EMSK%3C/text%3E%3C/svg%3E",
+      "image": "images/org/msk.png",
       "links": {
         "paper": null,
         "github": null,
@@ -74,7 +74,7 @@
       "authors": "Capital One",
       "venue": "Jan 2020 – Oct 2021",
       "description": "• Wrote real-time Splunk queries and built dashboards to monitor application traffic and surface production issues<br/>• Created Splunk alerts integrated with PagerDuty for immediate anomaly notification<br/>• Worked on RBAC and ABAC authentication and authorization for 40K+ API calls<br/>• Wrote Mocha test cases for Node.js backends<br/>• Handled production support with the offshore team, including AWS EC2 deployments and Route 53 traffic routing",
-      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%22160%22%3E%3Crect%20width%3D%22240%22%20height%3D%22160%22%20fill%3D%22%231B4F72%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2294%22%20font-family%3D%22sans-serif%22%20font-size%3D%2240%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EC1%3C/text%3E%3C/svg%3E",
+      "image": "images/org/capital-one.png",
       "links": {
         "paper": null,
         "github": null,
@@ -87,7 +87,7 @@
       "authors": "Caterpillar",
       "venue": "Jan 2018 – Nov 2019",
       "description": "• Built Java Spring Boot microservices ingesting IoT telemetry from <strong>50,000+ machines</strong>, processing <strong>5M+ records daily</strong><br/>• Developed REST API endpoints for Identity microservices and Spring Batch jobs across multiple databases using SQL<br/>• Built Hadoop and Airflow pipelines for streaming and batch machine data<br/>• Led requirements sessions, maintained traceability, and supported UAT with QA",
-      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%22160%22%3E%3Crect%20width%3D%22240%22%20height%3D%22160%22%20fill%3D%22%231B4F72%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2294%22%20font-family%3D%22sans-serif%22%20font-size%3D%2240%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3ECAT%3C/text%3E%3C/svg%3E",
+      "image": "images/org/caterpillar.png",
       "links": {
         "paper": null,
         "github": null,
@@ -100,7 +100,7 @@
       "authors": "Delta Airlines",
       "venue": "Apr 2016 – Jun 2017",
       "description": "• Mapped reporting requirements from 6+ business teams to 12+ source systems<br/>• Designed conceptual, logical and physical data models in Erwin covering 80+ tables<br/>• Documented and validated ETL mapping and data movement rules for warehouse loads<br/>• Designed and maintained 20+ initial and incremental load mappings",
-      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%22160%22%3E%3Crect%20width%3D%22240%22%20height%3D%22160%22%20fill%3D%22%231B4F72%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2294%22%20font-family%3D%22sans-serif%22%20font-size%3D%2240%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EDL%3C/text%3E%3C/svg%3E",
+      "image": "images/org/delta.png",
       "links": {
         "paper": null,
         "github": null,
@@ -113,7 +113,7 @@
       "authors": "Madhura Computers, India",
       "venue": "Jun 2013 – Jul 2014",
       "description": "• Developed a web-based training platform in Python, Flask and MySQL with REST APIs and authentication for 1,000+ learners<br/>• Designed database schemas and SQL queries for course, learner and assessment data<br/>• Worked with business users on system design and testing, using Git and Jira",
-      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%22160%22%3E%3Crect%20width%3D%22240%22%20height%3D%22160%22%20fill%3D%22%231B4F72%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2294%22%20font-family%3D%22sans-serif%22%20font-size%3D%2240%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EMC%3C/text%3E%3C/svg%3E",
+      "image": "images/org/madhura.png",
       "links": {
         "paper": null,
         "github": null,
