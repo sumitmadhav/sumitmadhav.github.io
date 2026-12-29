@@ -568,7 +568,7 @@
         if (!container || !skills) return;
 
         const categories = getSkillsCategories();
-        const VISIBLE_COUNT = 6; // reduce visible items per category
+        const VISIBLE_COUNT = 20; // show all skills
 
         container.innerHTML = categories.map(cat => {
             const list = skills[cat.key];
