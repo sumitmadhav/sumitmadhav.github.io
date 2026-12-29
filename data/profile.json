@@ -2,171 +2,167 @@
   "profile": {
     "name": "Sumit Madhav",
     "title": "Data Analyst",
-    "organization": "Mumbai, IN | 7 Years Experience",
+    "organization": "Mumbai, IN | 7+ Years Experience",
     "profileImage": "assets/sumit-profile.jpg",
     "cvPath": "assets/Sumit_DA_Resume.pdf",
     "metrics": [
-      "7 Years Experience",
-      "12M+ Txns/Day Pipelines",
-      "90% Fewer Manual Reports",
-      "40% Faster SQL Reconciliations"
+      "7+ Years Experience",
+      "40K+ Daily Readings",
+      "5M+ Daily Records",
+      "50K+ Connected Machines"
     ]
   },
-
   "bio": {
-    "introduction": "<span class=\"highlight\">Data Analyst</span> with <span class=\"highlight\">7 years</span> of experience turning complex data into actionable insights that drive strategic decision-making. Highly skilled in <span class=\"highlight\">SQL, Python, Tableau, and Excel</span> with proven impact across finance and healthcare.",
-    "background": "Expertise spans <span class=\"highlight\">data cleaning & wrangling, statistical analysis, A/B testing, regression modeling, and forecasting</span>. Adept at building automated reporting, KPI frameworks, and stakeholder-ready dashboards that improve performance and reduce manual effort.",
-    "researchFocus": "Professional focus on <span class=\"highlight\">risk and compliance analytics</span>, <span class=\"highlight\">time-series forecasting</span>, and <span class=\"highlight\">decision support dashboards</span>. Comfortable across the stack from SQL optimization to BI development and data pipeline automation."
+    "introduction": "<span class=\"highlight\">Data Analyst</span> with a Doctorate in Business Administration and <span class=\"highlight\">7+ years</span> of experience working with data across healthcare, finance and airline domains in the USA. Proficient in <span class=\"highlight\">SQL, Tableau, Power BI, and Excel</span>, with a strong background in data modeling, ETL mapping, data validation, and requirements gathering.",
+    "background": "Skilled at turning large, complex datasets into dashboards and insights that support business decisions. An engineering background gives me a clear view of how data is generated, moved, and stored, which helps me work effectively with both technical teams and business stakeholders.",
+    "researchFocus": "Doctoral research on the <span class=\"highlight\">Business Impact of third-party security breaches in Healthcare IoT</span>, which strengthened my qualitative analysis and risk assessment skills. <a href=\"https://www.researchgate.net/publication/385048061_THIRD-PARTY_SECURITY_BREACHES_IN_THE_HEALTHCARE_INTERNET_OF_THINGS_IoT_BUSINESS_IMPACT_ANALYSIS_THIRD-PARTY_SECURITY_BREACHES_IN_THE_HEALTHCARE_INTERNET_OF_THINGS_IoT_BUSINESS_IMPACT_ANALYSIS\" target=\"_blank\" rel=\"noopener\">Read the research on ResearchGate</a>. Supported DBA students with research methodology, data analysis, and dissertation development."
   },
-
   "contact": {
     "email": "sumit11bhaga@gmail.com",
     "phone": "+91 (992) 091-2407",
     "location": "Mumbai, IN",
     "linkedin": null,
-    "github": null,
+    "github": "https://github.com/sumitmadhav",
     "googleScholar": null,
     "twitter": null,
     "website": null,
     "trailhead": null
   },
-
   "navigation": [
-    {"label": "About", "href": "#banner"},
-    {"label": "Experience", "href": "#publications"},
-    {"label": "Projects", "href": "#projects"},
-    {"label": "Skills", "href": "#skills"},
-    {"label": "Education", "href": "#education"},
-    {"label": "Contact", "href": "mailto:sumit11bhaga@gmail.com"}
-  ],
-
-  "publications": [
     {
-      "id": "jpmorgan-chase",
-      "title": "Data Analyst",
-      "authors": "JPMorgan Chase & Co.",
-      "venue": "Apr 2023 – Present",
-      "description": "<div class='impact-metrics'><span class='metric'>12M+ Daily Txns</span><span class='metric'>90% ↓ Static Reports</span><span class='metric'>40% Faster SQL</span></div><br/><strong>Key Achievements:</strong><br/>• Designed and maintained automated data pipelines using SQL and Python to process <strong>12M+ daily financial transactions</strong> for end-of-day reporting across credit, lending, and asset management units<br/>• Built <strong>Tableau dashboards</strong> for intraday exposure, trade volume, and margin movement, <span class='highlight'>reducing reliance on static Excel reports by 90%+</span><br/>• Partnered with compliance to create exception reports for anomalous trades, <span class='highlight'>flagging 3–5 potential violations per quarter</span><br/>• Optimized SQL for post-trade reconciliation via indexing and query restructuring, <span class='highlight'>cutting runtime by ~40%</span><br/>• Performed correlation analysis on portfolio risk factors across multiple product lines to inform quarterly risk policy updates<br/>• Documented data logic, transformations, and governance in Confluence to improve audit readiness and onboarding",
-      "image": "images/org/jpmorgan-chase.svg",
-      "links": { "paper": null, "github": null, "status": null }
+      "label": "About",
+      "href": "#banner"
     },
     {
-      "id": "pnc-financial",
-      "title": "Data Analyst",
-      "authors": "PNC Financial Services",
-      "venue": "Feb 2022 – Mar 2023",
-      "description": "<div class='impact-metrics'><span class='metric'>7 Data Sources</span><span class='metric'>18% ↑ Forecast Acc.</span><span class='metric'>25+ Hrs/Month Saved</span></div><br/><strong>Key Achievements:</strong><br/>• Consolidated customer, transaction, and credit data from <strong>7 systems</strong> using PostgreSQL and Python, <span class='highlight'>cutting reconciliation time by 30%</span><br/>• Built time-series models (ARIMA, Prophet) to project default rates, <span class='highlight'>improving forecast accuracy by 18%</span><br/>• Delivered interactive <strong>Power BI</strong> dashboards that enabled daily monitoring of loan cycle times, <span class='highlight'>reducing average processing by 2.4 days</span><br/>• Ran <strong>A/B tests</strong> on segmentation strategies; <span class='highlight'>increased cross-sell uptake by 12%</span><br/>• Automated executive reporting to replace manual Excel workflows, <span class='highlight'>saving 25+ hours per month</span><br/>• Defined KPI logic and validation rules to standardize weekly scorecards",
-      "image": "images/org/pnc-financial.svg",
-      "links": { "paper": null, "github": null, "status": null }
+      "label": "Experience",
+      "href": "#publications"
     },
     {
-      "id": "humana",
-      "title": "Data Analyst",
-      "authors": "Humana",
-      "venue": "Apr 2019 – Jun 2021",
-      "description": "<div class='impact-metrics'><span class='metric'>35% ↓ Prep Time</span><span class='metric'>9% ↑ Readmission Pred.</span><span class='metric'>HIPAA Compliant</span></div><br/><strong>Key Achievements:</strong><br/>• Integrated claims, pharmacy, and clinical data across EHR systems into unified tables for risk stratification, <span class='highlight'>reducing preprocessing time by 35%</span><br/>• Built <strong>logistic regression</strong> models in R to predict 30-day readmission, <span class='highlight'>improving identification accuracy by 9%</span><br/>• Delivered parameterized <strong>Tableau</strong> dashboards on plan utilization to inform product design adjustments<br/>• Applied de-identification techniques for <strong>HIPAA</strong> compliance to enable secure data sharing<br/>• Authored SQL transformation documentation and lineage to support CMS audits",
-      "image": "images/org/humana.svg",
-      "links": { "paper": null, "github": null, "status": null }
+      "label": "Projects",
+      "href": "#projects"
     },
     {
-      "id": "tenet-healthcare",
-      "title": "Data Analyst",
-      "authors": "Tenet Healthcare",
-      "venue": "Feb 2016 – Dec 2018",
-      "description": "<div class='impact-metrics'><span class='metric'>60+ Facilities</span><span class='metric'>12% ↓ Discharge Delays</span><span class='metric'>11% ↓ Claim Rejections</span></div><br/><strong>Key Achievements:</strong><br/>• Monitored discharge patterns across <strong>60+ hospitals</strong>, identifying bottlenecks and <span class='highlight'>reducing delays by 12% YoY</span><br/>• Led ETL jobs in SQL Server to consolidate vitals and procedures, <span class='highlight'>cutting nightly refresh from 8h to &lt;2h</span><br/>• Conducted root cause analysis on 30-day readmissions, contributing to protocol changes that <span class='highlight'>reduced unplanned returns by 5%</span><br/>• Built data quality checks for billing systems, <span class='highlight'>lowering claim rejections by 11%</span><br/>• Delivered Excel/VBA reports for scheduling and staffing to aid planning and reduce overtime",
-      "image": "images/org/tenet-healthcare.png",
-      "links": { "paper": null, "github": null, "status": null }
+      "label": "Skills",
+      "href": "#skills"
     },
     {
-      "id": "cybage-software",
-      "title": "SQL Developer",
-      "authors": "Cybage Software",
-      "venue": "Jan 2014 – Sep 2014",
-      "description": "<div class='impact-metrics'><span class='metric'>45% Faster SQL</span><span class='metric'>15M Records Migrated</span><span class='metric'>99.9% Uptime</span></div><br/><strong>Key Achievements:</strong><br/>• Created optimized stored procedures for large financial clients, <span class='highlight'>reducing execution times by up to 45%</span><br/>• Developed and deployed ETL pipelines with SSIS for daily batch updates, <span class='highlight'>cutting refresh delays by &gt;2 hours</span><br/>• Validated 50+ complex views/joins for legacy BI dashboards prior to major release<br/>• Maintained SQL Server Agent jobs and error logs to ensure <strong>99.9% uptime</strong> of scheduled refreshes<br/>• Built migration scripts to move <strong>15M+ records</strong> during decommissioning with <strong>zero data loss</strong>",
-      "image": "images/cybage-software-logo.png",
-      "links": { "paper": null, "github": null, "status": null }
+      "label": "Education",
+      "href": "#education"
+    },
+    {
+      "label": "Contact",
+      "href": "mailto:sumit11bhaga@gmail.com"
     }
   ],
-
+  "publications": [
+    {
+      "id": "msk",
+      "title": "Software Engineer",
+      "authors": "Memorial Sloan Kettering Cancer Center",
+      "venue": "Feb 2022 – May 2023",
+      "description": "• Built a remote patient monitoring system in response to COVID, with Node.js REST APIs collecting IoT device data, handling <strong>40,000+ readings daily</strong> for 600+ patients in MongoDB<br/>• Developed responsive React.js dashboards for clinicians to track vitals and alerts in near real time, with page loads under 2 seconds<br/>• Integrated 4 third-party services and APIs (SMS and email alerts), removing the need for manual data entry<br/>• Hosted the platform on AWS (S3, Lambda, EC2) for 150+ clinical users with 99.9% uptime<br/>• Secured patient data with least-privilege AWS IAM roles and policies across 10+ services, following HIPAA-aligned practices",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%22160%22%3E%3Crect%20width%3D%22240%22%20height%3D%22160%22%20fill%3D%22%231B4F72%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2294%22%20font-family%3D%22sans-serif%22%20font-size%3D%2240%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EMSK%3C/text%3E%3C/svg%3E",
+      "links": {
+        "paper": null,
+        "github": null,
+        "status": null
+      }
+    },
+    {
+      "id": "capital-one",
+      "title": "Software Engineer",
+      "authors": "Capital One",
+      "venue": "Jan 2020 – Oct 2021",
+      "description": "• Wrote real-time Splunk queries and built dashboards to monitor application traffic and surface production issues<br/>• Created Splunk alerts integrated with PagerDuty for immediate anomaly notification<br/>• Worked on RBAC and ABAC authentication and authorization for 40K+ API calls<br/>• Wrote Mocha test cases for Node.js backends<br/>• Handled production support with the offshore team, including AWS EC2 deployments and Route 53 traffic routing",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%22160%22%3E%3Crect%20width%3D%22240%22%20height%3D%22160%22%20fill%3D%22%231B4F72%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2294%22%20font-family%3D%22sans-serif%22%20font-size%3D%2240%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EC1%3C/text%3E%3C/svg%3E",
+      "links": {
+        "paper": null,
+        "github": null,
+        "status": null
+      }
+    },
+    {
+      "id": "caterpillar",
+      "title": "Software Engineer",
+      "authors": "Caterpillar",
+      "venue": "Jan 2018 – Nov 2019",
+      "description": "• Built Java Spring Boot microservices ingesting IoT telemetry from <strong>50,000+ machines</strong>, processing <strong>5M+ records daily</strong><br/>• Developed REST API endpoints for Identity microservices and Spring Batch jobs across multiple databases using SQL<br/>• Built Hadoop and Airflow pipelines for streaming and batch machine data<br/>• Led requirements sessions, maintained traceability, and supported UAT with QA",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%22160%22%3E%3Crect%20width%3D%22240%22%20height%3D%22160%22%20fill%3D%22%231B4F72%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2294%22%20font-family%3D%22sans-serif%22%20font-size%3D%2240%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3ECAT%3C/text%3E%3C/svg%3E",
+      "links": {
+        "paper": null,
+        "github": null,
+        "status": null
+      }
+    },
+    {
+      "id": "delta",
+      "title": "Data Modeler",
+      "authors": "Delta Airlines",
+      "venue": "Apr 2016 – Jun 2017",
+      "description": "• Mapped reporting requirements from 6+ business teams to 12+ source systems<br/>• Designed conceptual, logical and physical data models in Erwin covering 80+ tables<br/>• Documented and validated ETL mapping and data movement rules for warehouse loads<br/>• Designed and maintained 20+ initial and incremental load mappings",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%22160%22%3E%3Crect%20width%3D%22240%22%20height%3D%22160%22%20fill%3D%22%231B4F72%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2294%22%20font-family%3D%22sans-serif%22%20font-size%3D%2240%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EDL%3C/text%3E%3C/svg%3E",
+      "links": {
+        "paper": null,
+        "github": null,
+        "status": null
+      }
+    },
+    {
+      "id": "madhura",
+      "title": "Developer",
+      "authors": "Madhura Computers, India",
+      "venue": "Jun 2013 – Jul 2014",
+      "description": "• Developed a web-based training platform in Python, Flask and MySQL with REST APIs and authentication for 1,000+ learners<br/>• Designed database schemas and SQL queries for course, learner and assessment data<br/>• Worked with business users on system design and testing, using Git and Jira",
+      "image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%22160%22%3E%3Crect%20width%3D%22240%22%20height%3D%22160%22%20fill%3D%22%231B4F72%22/%3E%3Ctext%20x%3D%22120%22%20y%3D%2294%22%20font-family%3D%22sans-serif%22%20font-size%3D%2240%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EMC%3C/text%3E%3C/svg%3E",
+      "links": {
+        "paper": null,
+        "github": null,
+        "status": null
+      }
+    }
+  ],
   "skills": {
-    "dataAnalysisStatisticalMethods": [
-      "Data Cleaning & Wrangling",
-      "Statistical Analysis",
-      "Hypothesis Testing",
-      "A/B Testing",
-      "Regression Modeling",
-      "Time Series Analysis",
-      "Forecasting",
-      "Root Cause Analysis",
-      "Exploratory Data Analysis (EDA)"
-    ],
-    "programmingQueryLanguages": [
-      "SQL (MySQL, PostgreSQL, MS SQL Server)",
-      "Python (Pandas, NumPy, SciPy, Matplotlib, Seaborn)",
-      "R (ggplot2, dplyr, tidyverse, caret)",
-      "DAX",
-      "VBA (Excel Macros & Automation)"
-    ],
     "dataVisualizationReporting": [
       "Tableau",
       "Power BI",
-      "Looker",
-      "QlikView",
-      "Excel (PivotTables, Power Query, VLOOKUP, Macros)",
-      "Data Storytelling",
-      "Dashboard Development",
-      "Automated Reporting"
+      "Excel",
+      "Splunk Dashboards",
+      "PagerDuty Alerts"
+    ],
+    "programmingQueryLanguages": [
+      "SQL",
+      "MySQL",
+      "SQLite",
+      "Oracle",
+      "MongoDB",
+      "Python",
+      "Java",
+      "Node.js",
+      "JavaScript (React)"
     ],
     "dataEngineeringETL": [
-      "Airflow",
-      "Alteryx",
-      "Informatica",
-      "dbt",
-      "Apache Spark",
+      "Data Modeling (Erwin)",
+      "ETL Mapping",
+      "Data Warehousing",
+      "Data Movement Rules",
+      "Data Validation",
+      "Kafka",
       "Hadoop",
-      "Data Pipeline Design",
-      "Data Integration"
-    ],
-    "dataWarehousingDatabases": [
-      "Snowflake",
-      "Amazon Redshift",
-      "Azure Synapse",
-      "Teradata",
-      "Oracle",
-      "NoSQL (MongoDB, Cassandra)"
+      "Airflow"
     ],
     "businessIntelligenceDecisionSupport": [
-      "KPI Design",
-      "Performance Metrics",
-      "Business Requirements Gathering",
-      "Decision Support Systems",
-      "Stakeholder Reporting",
-      "Cross-functional Collaboration",
-      "HIPAA Compliance"
-    ],
-    "machineLearning": [
-      "Scikit-learn",
-      "XGBoost",
-      "Clustering",
-      "Classification",
-      "Feature Engineering",
-      "Model Evaluation Metrics"
-    ],
-    "workflowAgileCollaboration": [
-      "Agile/Scrum Methodologies",
-      "Sprint Planning",
-      "Jira",
-      "Confluence",
-      "Git/GitHub",
-      "Stakeholder Communication"
+      "Requirements Gathering",
+      "Requirements Traceability",
+      "User Acceptance Testing",
+      "Stakeholder Communication",
+      "Risk Assessment",
+      "Research Methodology"
     ],
     "cloudDevOpsIntegration": [
-      "AWS (S3, Athena, Lambda, Redshift)",
-      "Microsoft Azure",
-      "CI/CD Pipelines"
+      "AWS (S3, Lambda, EC2, Route 53, IAM)",
+      "Docker"
     ]
   },
-
   "projects": [
     {
       "id": "eeg-brain-mapping-classification",
@@ -183,16 +179,34 @@
         "muted": false,
         "controls": false
       },
-      "techStack": ["Python", "Statistical Signal Processing", "Machine Learning", "NumPy", "PyWavelets", "Flask", "Healthcare Data Analysis", "Pattern Recognition"],
+      "techStack": [
+        "Python",
+        "Statistical Signal Processing",
+        "Machine Learning",
+        "NumPy",
+        "PyWavelets",
+        "Flask",
+        "Healthcare Data Analysis",
+        "Pattern Recognition"
+      ],
       "links": {
         "website": null,
         "github": "https://github.com/sumitmadhav/brain-mapping-eeg-classification",
         "details": "#eeg-brain-mapping-classification"
       },
       "metrics": [
-        { "label": "Classification Accuracy", "value": "MSE <600" },
-        { "label": "Image Processing", "value": "256x256px" },
-        { "label": "Decomposition Levels", "value": "3-Level DWT" }
+        {
+          "label": "Classification Accuracy",
+          "value": "MSE <600"
+        },
+        {
+          "label": "Image Processing",
+          "value": "256x256px"
+        },
+        {
+          "label": "Decomposition Levels",
+          "value": "3-Level DWT"
+        }
       ]
     },
     {
@@ -210,16 +224,34 @@
         "muted": false,
         "controls": false
       },
-      "techStack": ["Python", "Pandas", "Matplotlib", "Seaborn", "Tableau", "RFM Analysis", "Customer Segmentation", "Data Cleaning"],
+      "techStack": [
+        "Python",
+        "Pandas",
+        "Matplotlib",
+        "Seaborn",
+        "Tableau",
+        "RFM Analysis",
+        "Customer Segmentation",
+        "Data Cleaning"
+      ],
       "links": {
         "website": null,
         "github": "https://github.com/sumitmadhav/data-analytics-customer-segmentation",
         "details": "#customer-segmentation-rfm-analysis"
       },
       "metrics": [
-        { "label": "Customer Segments", "value": "11" },
-        { "label": "Analysis Method", "value": "RFM" },
-        { "label": "Industry Focus", "value": "Automotive" }
+        {
+          "label": "Customer Segments",
+          "value": "11"
+        },
+        {
+          "label": "Analysis Method",
+          "value": "RFM"
+        },
+        {
+          "label": "Industry Focus",
+          "value": "Automotive"
+        }
       ]
     },
     {
@@ -237,16 +269,33 @@
         "muted": false,
         "controls": false
       },
-      "techStack": ["Power BI", "DAX", "Banking Analytics", "Credit Score Analysis", "Financial Modeling", "Risk Management", "Performance Metrics"],
+      "techStack": [
+        "Power BI",
+        "DAX",
+        "Banking Analytics",
+        "Credit Score Analysis",
+        "Financial Modeling",
+        "Risk Management",
+        "Performance Metrics"
+      ],
       "links": {
         "website": null,
         "github": "https://github.com/sumitmadhav/financial-insights-in-banking-data-using-powerbi",
         "details": "#banking-financial-insights-dashboard"
       },
       "metrics": [
-        { "label": "Branch Efficiency", "value": "Multi-Branch" },
-        { "label": "Analytics Type", "value": "Credit & Risk" },
-        { "label": "Decision Support", "value": "Strategic" }
+        {
+          "label": "Branch Efficiency",
+          "value": "Multi-Branch"
+        },
+        {
+          "label": "Analytics Type",
+          "value": "Credit & Risk"
+        },
+        {
+          "label": "Decision Support",
+          "value": "Strategic"
+        }
       ]
     },
     {
@@ -264,16 +313,34 @@
         "muted": false,
         "controls": false
       },
-      "techStack": ["MySQL", "Python", "SQLAlchemy", "Dimensional Modeling", "ETL Pipelines", "Power BI", "DAX", "Database Architecture"],
+      "techStack": [
+        "MySQL",
+        "Python",
+        "SQLAlchemy",
+        "Dimensional Modeling",
+        "ETL Pipelines",
+        "Power BI",
+        "DAX",
+        "Database Architecture"
+      ],
       "links": {
         "website": null,
         "github": "https://github.com/sumitmadhav/finances-database",
         "details": "#personal-finance-database-system"
       },
       "metrics": [
-        { "label": "Database Design", "value": "Star Schema" },
-        { "label": "Table Structure", "value": "4 Dim + 1 Fact" },
-        { "label": "ETL Automation", "value": "Full Pipeline" }
+        {
+          "label": "Database Design",
+          "value": "Star Schema"
+        },
+        {
+          "label": "Table Structure",
+          "value": "4 Dim + 1 Fact"
+        },
+        {
+          "label": "ETL Automation",
+          "value": "Full Pipeline"
+        }
       ]
     },
     {
@@ -291,46 +358,61 @@
         "muted": false,
         "controls": false
       },
-      "techStack": ["Excel", "VBA", "Power Query", "Power Pivot", "Macro Development", "Dynamic Dashboards", "Financial Modeling", "Inventory Management"],
+      "techStack": [
+        "Excel",
+        "VBA",
+        "Power Query",
+        "Power Pivot",
+        "Macro Development",
+        "Dynamic Dashboards",
+        "Financial Modeling",
+        "Inventory Management"
+      ],
       "links": {
         "website": null,
         "github": "https://github.com/sumitmadhav/excel-portfolio-project",
         "details": "#advanced-excel-vba-automation"
       },
       "metrics": [
-        { "label": "Automation Type", "value": "VBA Macros" },
-        { "label": "Dashboard Style", "value": "Dynamic" },
-        { "label": "Business Domains", "value": "Multi-Domain" }
+        {
+          "label": "Automation Type",
+          "value": "VBA Macros"
+        },
+        {
+          "label": "Dashboard Style",
+          "value": "Dynamic"
+        },
+        {
+          "label": "Business Domains",
+          "value": "Multi-Domain"
+        }
       ]
     }
   ],
-
   "certifications": [],
-
   "education": [
     {
-      "degree": "Doctorate in Buisness Adminstration",
+      "degree": "Doctorate in Business Administration (DBA)",
       "institution": "Westcliff University",
       "location": "Irvine, CA",
       "year": "Sep 2024",
       "logo": "images/edu/westcliff.jpeg"
     },
     {
-      "degree": "Master's in Information System",
+      "degree": "Master of Information Systems (MIS)",
       "institution": "South University",
       "location": "Tampa, FL",
       "year": "Dec 2015",
       "logo": "images/edu/south-university.png"
     },
     {
-      "degree": "Bachelor's in Computer Science",
+      "degree": "Bachelor of Engineering in Computer Engineering",
       "institution": "Mumbai University",
       "location": "Mumbai, India",
       "year": "May 2013",
       "logo": "images/edu/mumbai_university_logo.jpeg"
     }
   ],
-
   "siteConfig": {
     "siteTitle": "Sumit Madhav - Data Analyst",
     "favicon": null,
